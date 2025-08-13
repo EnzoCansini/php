@@ -1,0 +1,8 @@
+Endereço da JSON da Lista de POKEMONS
+------------------------------------------------
+
+Link da API: https://www.canalti.com.br/api/pokemons.json
+
+------------------------------------------------
+Desenvolver uma aplicação que liste e apresente os Pokemons usando os Cards do BootStrap.
+
