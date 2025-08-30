@@ -67,7 +67,7 @@ if (!$data){
                 $data6 = json_decode($jsonConteudo6, true);
                 
                 ?>
-                    <button href="pokedex1.php?id=<?=$data6['id']?>"><?= $formas['pokemon']['name']?></button>
+                    <button href="pokedex1.php?id=<?=$data6['id']?>" class="btn btn-outline-primary"><?= $formas['pokemon']['name']?></button>
                 <?php $Nid = $data6['id'];
             }
             ?>

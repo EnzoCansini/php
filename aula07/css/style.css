@@ -1,0 +1,94 @@
+:root {
+  --primary-color: #6c4a34;
+  --accent-color: #d4a76a;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  background-color: #f9f5f0;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+.nav-link {
+  color: #6c4a34;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: var(--accent-color);
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent-color);
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.card-title {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.price {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #5a3d2b;
+  border-color: #5a3d2b;
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+footer {
+  border-top: 1px solid #ebebeb;
+}
+
+.product-detail-img {
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
